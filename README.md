@@ -1,4 +1,4 @@
-# ESP32-C3 BLE Air Mouse
+# Wearable BLE Gesture Mouse
 
 A wearable, gesture-controlled mouse built with an ESP32-C3 Super Mini and an MPU6050 Gyroscope. This device uses Bluetooth Low Energy (BLE) to act as a native computer mouse without needing any extra software or drivers on the PC.
 
